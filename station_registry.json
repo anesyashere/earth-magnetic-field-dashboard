@@ -1,0 +1,20 @@
+{
+  "original_supermag_20240508_20240514.xlsx": {
+    "detected_stations": [
+      "ABG",
+      "GAN",
+      "GUA",
+      "HYB",
+      "PHU"
+    ],
+    "main_research_stations": [
+      "ABG",
+      "HYB",
+      "GAN"
+    ],
+    "additional_stations": [
+      "GUA",
+      "PHU"
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "stored_name": "ABG__original_supermag_20240508_20240514__auto.xlsx",
+    "original_name": "original_supermag_20240508_20240514.xlsx",
+    "display_name": "original_supermag_20240508_20240514.xlsx \u2192 ABG (automatic processing)",
+    "station": "ABG",
+    "available_dates": [
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-14"
+    ],
+    "usable_rows": 8638,
+    "input_type": "original_supermag",
+    "quality": {
+      "rows": 10080,
+      "valid_components": 8640,
+      "valid_delta_h": 8638,
+      "missing_delta_h": 1442,
+      "available_dates": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11",
+        "2024-05-12",
+        "2024-05-13",
+        "2024-05-14"
+      ]
+    },
+    "station_group": "main_research"
+  },
+  {
+    "stored_name": "GAN__original_supermag_20240508_20240514__auto.xlsx",
+    "original_name": "original_supermag_20240508_20240514.xlsx",
+    "display_name": "original_supermag_20240508_20240514.xlsx \u2192 GAN (automatic processing)",
+    "station": "GAN",
+    "available_dates": [
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-14"
+    ],
+    "usable_rows": 10074,
+    "input_type": "original_supermag",
+    "quality": {
+      "rows": 10080,
+      "valid_components": 10076,
+      "valid_delta_h": 10074,
+      "missing_delta_h": 6,
+      "available_dates": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11",
+        "2024-05-12",
+        "2024-05-13",
+        "2024-05-14"
+      ]
+    },
+    "station_group": "main_research"
+  },
+  {
+    "stored_name": "GUA__original_supermag_20240508_20240514__auto.xlsx",
+    "original_name": "original_supermag_20240508_20240514.xlsx",
+    "display_name": "original_supermag_20240508_20240514.xlsx \u2192 GUA (automatic processing)",
+    "station": "GUA",
+    "available_dates": [
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-14"
+    ],
+    "usable_rows": 6508,
+    "input_type": "original_supermag",
+    "quality": {
+      "rows": 10080,
+      "valid_components": 6509,
+      "valid_delta_h": 6508,
+      "missing_delta_h": 3572,
+      "available_dates": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11",
+        "2024-05-12",
+        "2024-05-13",
+        "2024-05-14"
+      ]
+    },
+    "station_group": "additional"
+  },
+  {
+    "stored_name": "HYB__original_supermag_20240508_20240514__auto.xlsx",
+    "original_name": "original_supermag_20240508_20240514.xlsx",
+    "display_name": "original_supermag_20240508_20240514.xlsx \u2192 HYB (automatic processing)",
+    "station": "HYB",
+    "available_dates": [
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-14"
+    ],
+    "usable_rows": 10079,
+    "input_type": "original_supermag",
+    "quality": {
+      "rows": 10080,
+      "valid_components": 10080,
+      "valid_delta_h": 10079,
+      "missing_delta_h": 1,
+      "available_dates": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11",
+        "2024-05-12",
+        "2024-05-13",
+        "2024-05-14"
+      ]
+    },
+    "station_group": "main_research"
+  },
+  {
+    "stored_name": "PHU__original_supermag_20240508_20240514__auto.xlsx",
+    "original_name": "original_supermag_20240508_20240514.xlsx",
+    "display_name": "original_supermag_20240508_20240514.xlsx \u2192 PHU (automatic processing)",
+    "station": "PHU",
+    "available_dates": [
+      "2024-05-08",
+      "2024-05-09",
+      "2024-05-10",
+      "2024-05-11",
+      "2024-05-12",
+      "2024-05-13",
+      "2024-05-14"
+    ],
+    "usable_rows": 9494,
+    "input_type": "original_supermag",
+    "quality": {
+      "rows": 10080,
+      "valid_components": 9496,
+      "valid_delta_h": 9494,
+      "missing_delta_h": 586,
+      "available_dates": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11",
+        "2024-05-12",
+        "2024-05-13",
+        "2024-05-14"
+      ]
+    },
+    "station_group": "additional"
+  }
+]
