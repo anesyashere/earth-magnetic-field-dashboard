@@ -1679,3 +1679,4 @@ with tab4:
 st.markdown("---")
 st.caption("Final Year Project 2 | Data-Driven Modelling of Earth Magnetic Field Prediction | SuperMAG historical data")
 st.caption("Research scope: ABG, HYB, GAN | Models: Ridge, XGBoost, LSTM, Persistence | Metrics: MAE, MSE, RMSE")
+
